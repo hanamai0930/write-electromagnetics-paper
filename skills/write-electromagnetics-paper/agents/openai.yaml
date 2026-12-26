@@ -1,0 +1,4 @@
+interface:
+  display_name: "电磁学论文撰写"
+  short_description: "面向电磁散射、传播、建模、数值算法与场分布研究，从材料到论文初稿与修订"
+  default_prompt: "请用 $write-electromagnetics-paper 阅读我提供的研究材料，帮我写一篇电磁学论文。"
